@@ -1,0 +1,5 @@
+effect/efc001/white_BM.tex,6
+effect/efc001/kami_00.mrl,6
+effect/efc001/kami_00.mod,6
+effect/efc001/efc001.efl,6
+effect/efc001/efc001_01.efl,6

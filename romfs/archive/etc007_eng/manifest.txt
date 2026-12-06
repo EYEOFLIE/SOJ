@@ -1,0 +1,3 @@
+obj/etc/etc007/model/etc007_magatama_BM.tex,0
+obj/etc/etc007/model/etc007.mrl,6
+obj/etc/etc007/model/etc007.mod,6

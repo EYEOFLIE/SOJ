@@ -1,0 +1,13 @@
+scene/event/event0000/effect/C_ef_ev0000_10/ef_ev0000_10_BM.tex,6
+scene/event/event0000/effect/C_ef_ev0000_10/ef_ev0000_10_NM.tex,6
+scene/event/event0000/effect/C_ef_ev0000_10/C_ef_ev0000_10.mrl,6
+scene/event/event0000/effect/C_ef_ev0000_10/C_ef_ev0000_10.mod,6
+scene/event/event0000/effect/ef_ev0000.ean,6
+scene/event/event0000/effect/ef_ev0000_00_HQ.tex,6
+scene/event/event0000/effect/ef_ev0000_00.efl,6
+scene/event/event0000/effect/ef_ev0000_01_HQ.tex,6
+scene/event/event0000/effect/ef_ev0000.sdl,6
+scene/event/event0000/effect/ef_ev0000_water.sdl,6
+scene/event/event0000/effect/ef_ev0000_water1.sdl,6
+scene/event/event0000/effect/ef_ev0000_water2.sdl,6
+scene/event/event0000/event0000.sdl,6

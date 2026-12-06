@@ -1,0 +1,12 @@
+obj/etc/etc000/effect/ef_etc000_0000.sdl,6
+obj/etc/etc000/effect/ef_etc000_0001.sdl,6
+obj/etc/etc000/model/etc000_hammer_BM_NOMIP.tex,6
+obj/etc/etc000/model/etc000_hammer2_BM_NOMIP.tex,6
+obj/etc/etc000/model/etc000_outline_BM_NOMIP.tex,6
+obj/etc/etc000/model/etc000.mrl,6
+obj/etc/etc000/model/etc000.mod,6
+obj/etc/etc000/motion/etc000.lmt,6
+obj/etc/etc000/motion/etc000_0000.sdl,6
+obj/etc/etc000/motion/etc000_0001.sdl,6
+obj/etc/etc000/etc000.xfs,6
+obj/etc/etc000/model/flash01_BM.tex,6

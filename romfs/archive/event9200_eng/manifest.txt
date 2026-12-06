@@ -1,0 +1,9 @@
+scene/event/event9200/event_9200_00_BM_NOMIP_HQ.tex,6
+scene/event/event9200/event_9200_01_BM_NOMIP.tex,6
+scene/event/event9200/event_9200_font00_eng_BM_NOMIP.tex,6
+scene/event/event9200/event_9200_font01_eng_BM_NOMIP.tex,6
+scene/event/event9200/event_9200_font02_eng_BM_NOMIP.tex,6
+scene/event/event9200/event_9200_font03_eng_BM_NOMIP.tex,6
+scene/event/event9200/event_9200_font04_eng_BM_NOMIP.tex,6
+scene/event/event9200/event_9200_eng.gui,6
+scene/event/event9200/event_9200_eng.sdl,6

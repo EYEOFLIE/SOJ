@@ -1,0 +1,7 @@
+effect/ef004/ef004_001.ean,6
+effect/ef004/ef004_001_BM.tex,6
+effect/ef004/ef004_002.ean,6
+effect/ef004/ef004_002_BM.tex,6
+effect/ef004/ef004_000.e2d,6
+effect/ef004/ef004_000.ean,6
+effect/ef004/ef004_000_BM.tex,6

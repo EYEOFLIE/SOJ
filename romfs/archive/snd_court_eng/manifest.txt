@@ -1,0 +1,10 @@
+sound/se/court/data/kizuchi.mad,0
+sound/se/court/data/yuzai_muzai_moji.mad,0
+sound/se/court/data/shogen_jimmon_start.mad,0
+sound/se/court/data/partner_assist.mad,0
+sound/se/court/data/ikoku_kizuchi_1632.mad,0
+sound/se/court/data/moji_ikoku_1632.mad,0
+sound/se/court/data/moji_ikoku_fx_1632.mad,0
+sound/se/court/data/moji_ikoku_muzai_1632.mad,0
+sound/se/court/se_court.sbk,6
+sound/se/court/se_court.srq,6

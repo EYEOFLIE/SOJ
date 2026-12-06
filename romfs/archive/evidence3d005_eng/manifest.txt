@@ -1,0 +1,10 @@
+evidence3d/evidence0105/model/evi0105_00_BM_HQ_NOMIP.tex,6
+evidence3d/evidence0105/model/evi0105_Atari.mrl,6
+evidence3d/evidence0105/model/evi0105_Atari.mod,6
+evidence3d/evidence0105/model/evi0105_Atari.sbc,6
+evidence3d/evidence0105/model/evi0105_shoe.mrl,6
+evidence3d/evidence0105/model/evi0105_shoe.mod,6
+evidence3d/evidence0105/motion/evidence0105.lmt,6
+sound/se/3d_shoes/data/3d_velcro_1632.mad,0
+sound/se/3d_shoes/se_3d_shoes.sbk,6
+sound/se/3d_shoes/se_3d_shoes.srq,6

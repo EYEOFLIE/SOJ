@@ -1,0 +1,14 @@
+obj/chr/chr224/model/chr224_ol_BM_NOMIP.tex,6
+obj/chr/chr224/model/chr224_tiger_BM_NOMIP.tex,6
+obj/chr/chr224/model/chr224_deer_BM_NOMIP.tex,6
+obj/chr/chr224/model/chr224_squi_BM_NOMIP.tex,6
+obj/chr/chr224/model/chr224_birdA_BM_NOMIP.tex,6
+obj/chr/chr224/model/chr224_birdB_BM_NOMIP.tex,6
+obj/chr/chr224/model/chr224.mrl,6
+obj/chr/chr224/model/chr224.mod,6
+obj/chr/chr224/motion/chr224.lmt,6
+obj/chr/chr224/motion/chr224_0108.sdl,6
+obj/chr/chr224/motion/chr224_0109.sdl,6
+obj/chr/chr224/motion/chr224_0114.sdl,6
+obj/chr/chr224/motion/chr224_0210.sdl,6
+obj/chr/chr224/chr224.xfs,6

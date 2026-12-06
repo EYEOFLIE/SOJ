@@ -1,0 +1,12 @@
+scene/event/event9000/effect/C_ef_ev9000_00/ef_ev9000_00_BM.tex,6
+scene/event/event9000/effect/C_ef_ev9000_00/C_ef_ev9000_00.mrl,6
+scene/event/event9000/effect/C_ef_ev9000_00/C_ef_ev9000_00.mod,6
+scene/event/event9000/effect/ef_ev9000_01.ean,6
+scene/event/event9000/effect/ef_ev9000_01_HQ.tex,6
+scene/event/event9000/effect/ef_ev9000_00.efl,6
+scene/event/event9000/effect/ef_event9000.sdl,6
+obj/etc/etc017/model/etc017_m_BM_HQ_NOMIP_eng.tex,6
+obj/etc/etc017/model/etc017_eng.mrl,6
+obj/etc/etc017/model/etc017_eng.mod,6
+obj/etc/etc017/motion/etc017_eng.lmt,6
+scene/event/event9000/event9000_eng.sdl,6

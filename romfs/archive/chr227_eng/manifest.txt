@@ -1,0 +1,17 @@
+obj/chr/chr227/model/chr227_kago_BM_NOMIP_eng.tex,6
+obj/chr/chr227/model/chr227_eng.mrl,6
+obj/chr/chr227/model/chr227_eng.mod,6
+obj/chr/chr227/motion/chr227.lmt,6
+obj/chr/chr227/motion/chr227_0100.sdl,6
+obj/chr/chr227/motion/chr227_0102.sdl,6
+obj/chr/chr227/motion/chr227_0114.sdl,6
+obj/chr/chr227/motion/chr227_0115.sdl,6
+obj/chr/chr227/motion/chr227_0116.sdl,6
+obj/chr/chr227/motion/chr227_0117.sdl,6
+obj/chr/chr227/motion/chr227_0118.sdl,6
+obj/chr/chr227/motion/chr227_0119.sdl,6
+obj/chr/chr227/motion/chr227_0120.sdl,6
+obj/chr/chr227/motion/chr227_0121.sdl,6
+obj/chr/chr227/chr227_eng.xfs,6
+obj/chr/chr227/model/chr227.mrl,6
+obj/chr/chr227/model/chr227.mod,6

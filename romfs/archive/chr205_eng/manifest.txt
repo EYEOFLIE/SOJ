@@ -1,0 +1,12 @@
+obj/chr/chr205/model/chr205_body_BM_NOMIP.tex,6
+obj/chr/chr205/model/chr205_ol_BM_NOMIP.tex,6
+obj/chr/chr205/model/chr205_hatol_BM_NOMIP.tex,6
+obj/chr/chr205/model/chr205_mant_BM_NOMIP.tex,6
+obj/chr/chr205/model/chr205_swd_BM_NOMIP.tex,6
+obj/chr/chr205/model/chr205_efc_BM_NOMIP.tex,6
+obj/chr/chr205/model/chr205.mrl,6
+obj/chr/chr205/model/chr205.mod,6
+obj/chr/chr205/motion/chr205.lmt,6
+obj/chr/chr205/motion/chr205_0100.sdl,6
+obj/chr/chr205/motion/chr205_0101.sdl,6
+obj/chr/chr205/chr205.xfs,6

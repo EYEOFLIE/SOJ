@@ -1,0 +1,10 @@
+effect/com/C_ef_com000_000/ef_com000_000_BM.tex,6
+effect/com/C_ef_com000_000/ef_com000_002_BM_HQ.tex,6
+effect/com/C_ef_com000_000/ef_com000_001_BM_HQ.tex,6
+effect/com/C_ef_com000_000/C_ef_com000_000.mrl,6
+effect/com/C_ef_com000_000/C_ef_com000_000.mod,6
+effect/com/ef_com000_200.ean,6
+effect/com/ef_com000_200_HQ.tex,6
+effect/com/ef_com000_000.e2d,6
+effect/com/ef_com000_000.efl,6
+effect/com/ef_com000_010.efl,6

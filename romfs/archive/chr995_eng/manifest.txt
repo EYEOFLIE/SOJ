@@ -1,0 +1,8 @@
+obj/chr/chr995/model/chr995_soba_BM_NOMIP.tex,6
+obj/chr/chr995/model/chr995.mrl,6
+obj/chr/chr995/model/chr995.mod,6
+obj/chr/chr995/motion/chr995.lmt,6
+obj/chr/chr995/motion/chr995_0100.sdl,6
+obj/chr/chr995/motion/chr995_0101.sdl,6
+obj/chr/chr995/motion/chr995_0102.sdl,6
+obj/chr/chr995/chr995.xfs,6

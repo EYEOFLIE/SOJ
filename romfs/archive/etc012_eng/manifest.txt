@@ -1,0 +1,9 @@
+obj/etc/etc012/model/etc012_kidou_BM.tex,6
+obj/etc/etc012/model/etc012.mrl,6
+obj/etc/etc012/model/etc012.mod,6
+obj/etc/etc012/motion/etc012.lmt,6
+obj/etc/etc012/motion/etc012_0000.sdl,6
+obj/etc/etc012/motion/etc012_0001.sdl,6
+obj/etc/etc012/motion/etc012_0062.sdl,6
+obj/etc/etc012/motion/etc012_0100.sdl,6
+obj/etc/etc012/etc012.xfs,6

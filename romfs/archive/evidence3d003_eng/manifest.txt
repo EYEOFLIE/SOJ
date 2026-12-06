@@ -1,0 +1,11 @@
+evidence3d/evidence0103/model/chr202_body_BM_NOMIP.tex,6
+evidence3d/evidence0103/model/evi_0103_00_BM_NOMIP.tex,6
+evidence3d/evidence0103/model/evi_0103_01_BM_NOMIP.tex,6
+evidence3d/evidence0103/model/evi_0103_02_BM_NOMIP.tex,6
+evidence3d/evidence0103/model/evi_0103.mrl,6
+evidence3d/evidence0103/model/evi_0103.mod,6
+evidence3d/evidence0103/model/evi_0103.sbc,6
+evidence3d/evidence0103/model/evi_0103_atari.mrl,6
+evidence3d/evidence0103/model/evi_0103_atari.mod,6
+evidence3d/evidence0103/model/evi_0103_atari.sbc,6
+evidence3d/evidence0103/motion/evidence0103.lmt,6

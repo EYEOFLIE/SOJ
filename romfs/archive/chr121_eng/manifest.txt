@@ -1,0 +1,15 @@
+obj/chr/chr121/model/chr108_outline_BM_NOMIP.tex,6
+obj/chr/chr121/model/chr108_leg_NUKI_NOMIP.tex,6
+obj/chr/chr121/model/chr108_eye_BM_NOMIP.tex,6
+obj/chr/chr121/model/chr108_hand_BM_NOMIP.tex,6
+obj/chr/chr121/model/chr108_body_BM_NOMIP.tex,6
+obj/chr/chr121/model/chr108_face_BM_NOMIP.tex,6
+obj/chr/chr121/model/chr108_komo_NUKI_NOMIP.tex,6
+obj/chr/chr121/model/chr121.mrl,6
+obj/chr/chr121/model/chr121.mod,6
+obj/chr/chr121/motion/chr121.lmt,0
+obj/chr/chr121/motion/chr121_0201.sdl,6
+obj/chr/chr121/chr121.xfs,6
+obj/chr/chr121/motion/chr121.ctc,6
+obj/chr/chr121/motion/chr121_2.ctc,6
+obj/chr/chr121/motion/chr121_Chain_col00.ccl,6

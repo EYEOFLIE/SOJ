@@ -1,0 +1,8 @@
+UI/3_mg/32_kokoro/tex/image0300_00_eng_BM_NOMIP.tex,6
+UI/3_mg/32_kokoro/tex/image0300_01_BM_NOMIP.tex,6
+UI/3_mg/32_kokoro/tex/image0300_02_eng_BM_NOMIP.tex,6
+UI/3_mg/32_kokoro/kokoro_image0300_GS6.gui,6
+msg/kokoro_0300_eng.gmd,6
+UI/0_system/00_font/kokoro/font_kokoro0300_00_ID_HQ.tex,6
+UI/0_system/00_font/kokoro/font_kokoro0300.gfd,6
+UI/0_system/00_font/kokoro/font_kokoro0300_01_ID_HQ.tex,6

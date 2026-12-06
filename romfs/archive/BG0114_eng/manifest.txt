@@ -1,0 +1,13 @@
+BG/BG0114/under00_eng_BM_NOMIP.tex,6
+BG/BG0114/under01_BM_NOMIP.tex,6
+BG/BG0114/BG.mrl,6
+BG/BG0114/BG.mod,6
+BG/BG0114/BG0114.xfs,6
+BG/BG0114/BG0114_atari.mrl,6
+BG/BG0114/BG0114_atari.mod,6
+BG/BG0114/BG0114_atari.sbc,6
+BG/BG0114/BG0114_cam_BG.lcm,6
+BG/BG0114/BG0114_mot.lmt,6
+BG/BG0114/mouse.mrl,6
+BG/BG0114/mouse.mod,6
+BG/BG0114.sdl,6

@@ -1,0 +1,9 @@
+obj/etc/etc015/model/etc015_00JP_BM_HQ_NOMIP.tex,6
+obj/etc/etc015/model/etc015_01_BM_NOMIP.tex,6
+obj/etc/etc015/model/etc015.mrl,6
+obj/etc/etc015/model/etc015.mod,6
+obj/etc/etc015/model/etc015_0_BM_HQ_NOMIP_eng.tex,6
+obj/etc/etc015/model/etc015_1_BM_HQ_NOMIP_eng.tex,6
+obj/etc/etc015/model/etc015_eng.mrl,6
+obj/etc/etc015/model/etc015_eng.mod,6
+obj/etc/etc015/motion/etc015_eng.lmt,6

@@ -1,0 +1,9 @@
+effect/efc003/Minuku/minuku_01_MQ.tex,6
+effect/efc003/Minuku/Minuku.mrl,6
+effect/efc003/Minuku/Minuku.mod,6
+effect/efc003/insight01.sdl,6
+effect/efc003/Minuku/minuku_02_MQ.tex,6
+effect/efc003/Minuku/Minuku_purple.mrl,6
+effect/efc003/Minuku/Minuku_purple.mod,6
+effect/efc003/Minuku/Minuku_spiral.mrl,6
+effect/efc003/Minuku/Minuku_spiral.mod,6

@@ -1,0 +1,17 @@
+UI/6_scd/62_scd3/tex/scd3_common_BM_NOMIP_HQ.tex,6
+UI/6_scd/62_scd3/scd3_main.gui,6
+UI/6_scd/62_scd3/scd3_sub.gui,6
+puzzle/puzzle_mot.lmt,6
+puzzle/treasure_BM.tex,6
+puzzle/treasure01_BM_NOMIP.tex,6
+puzzle/treasure_BM_NOMIP.tex,6
+puzzle/treasure.mrl,6
+puzzle/treasure.mod,6
+puzzle/treasure_cam.lcm,6
+puzzle/treasure_top_cam.lcm,6
+sound/se/hougyoku/data/hougyoku_button_osu_1632.mad,0
+sound/se/hougyoku/data/hougyoku_lock_kaijyo_1632.mad,0
+sound/se/hougyoku/data/hougyoku_panel_tomaru_1632.mad,0
+sound/se/hougyoku/data/hougyoku_tobira_hiraku_1632.mad,0
+sound/se/hougyoku/se_hougyoku.sbk,6
+sound/se/hougyoku/se_hougyoku.srq,6

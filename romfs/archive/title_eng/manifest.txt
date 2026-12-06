@@ -1,0 +1,6 @@
+UI/4_menu/40_title/title_logo_eng.gui,6
+UI/4_menu/40_title/title_menu_sub.gui,6
+UI/4_menu/40_title/title_scen_sub.gui,6
+UI/4_menu/40_title/title_chapter_main.gui,6
+UI/4_menu/40_title/title_chapter_sub.gui,6
+UI/4_menu/40_title/common_bg.gui,6

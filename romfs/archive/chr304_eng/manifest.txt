@@ -1,0 +1,16 @@
+obj/chr/chr304/model/chr304_body_BM_NOMIP.tex,6
+obj/chr/chr304/model/chr304_face_BM_NOMIP.tex,6
+obj/chr/chr304/model/chr304_OL_BM_NOMIP.tex,6
+obj/chr/chr304/model/chr304_eff_BM_NOMIP.tex,6
+obj/chr/chr304/model/chr304.mrl,6
+obj/chr/chr304/model/chr304.mod,6
+obj/chr/chr304/motion/chr304.lmt,6
+obj/chr/chr304/motion/chr304_0100.sdl,6
+obj/chr/chr304/motion/chr304_0101.sdl,6
+obj/chr/chr304/motion/chr304_0102.sdl,6
+obj/chr/chr304/motion/chr304_0103.sdl,6
+obj/chr/chr304/motion/chr304_0104.sdl,6
+obj/chr/chr304/chr304.xfs,6
+sound/se/officer/data/officer_foley_1632.mad,0
+sound/se/officer/se_officer.sbk,6
+sound/se/officer/se_officer.srq,6

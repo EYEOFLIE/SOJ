@@ -1,0 +1,8 @@
+obj/chr/chr209/model/chr209_body_BM_HQ_NOMIP.tex,6
+obj/chr/chr209/model/chr208_eff_BM_NOMIP.tex,6
+obj/chr/chr209/model/chr209.mrl,6
+obj/chr/chr209/model/chr209.mod,6
+obj/chr/chr209/motion/chr209.lmt,6
+obj/chr/chr209/motion/chr209_0100.sdl,6
+obj/chr/chr209/motion/chr209_0101.sdl,6
+obj/chr/chr209/chr209.xfs,6

@@ -1,0 +1,15 @@
+UI/4_menu/43_extra/ex_index_main.gui,6
+UI/4_menu/43_extra/ex_index_sub.gui,6
+UI/4_menu/43_extra/ex_testimony.gui,6
+UI/4_menu/43_extra/ex_evtcut_sub.gui,6
+UI/4_menu/43_extra/ex_movie_main.gui,6
+UI/4_menu/43_extra/ex_costume_main.gui,6
+UI/4_menu/43_extra/ex_costume_sub.gui,6
+UI/4_menu/43_extra/tex/ex_eve00_eng_BM_NOMIP.tex,6
+UI/4_menu/43_extra/ex_gallery_sub.gui,6
+UI/4_menu/43_extra/ex_panel00.gui,6
+UI/4_menu/43_extra/ex_panel01.gui,6
+UI/4_menu/43_extra/ex_wallpaper_main.gui,6
+UI/4_menu/43_extra/ex_wallpaper_sub.gui,6
+UI/4_menu/43_extra/tex/ex_eve01_eng_BM_NOMIP.tex,6
+UI/4_menu/43_extra/tex/ex_mov_BM_NOMIP.tex,6

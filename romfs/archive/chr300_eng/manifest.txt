@@ -1,0 +1,4 @@
+obj/chr/chr300/model/chr300_BM_HQ.tex,6
+obj/chr/chr300/model/chr300.mrl,6
+obj/chr/chr300/model/chr300.mod,6
+obj/chr/chr300/chr300.xfs,6

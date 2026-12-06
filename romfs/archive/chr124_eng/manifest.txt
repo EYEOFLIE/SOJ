@@ -1,0 +1,7 @@
+obj/chr/chr124/model/chr124_juz_BM_NOMIP.tex,6
+obj/chr/chr124/model/chr124.mrl,6
+obj/chr/chr124/model/chr124.mod,6
+obj/chr/chr124/motion/chr124.lmt,6
+obj/chr/chr124/motion/chr124_0000.sdl,6
+obj/chr/chr124/motion/chr124_0001.sdl,6
+obj/chr/chr124/chr124.xfs,6

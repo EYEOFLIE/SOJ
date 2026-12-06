@@ -1,0 +1,12 @@
+evidence3d/evidence0102/model/evi0102_00_BM_NOMIP.tex,6
+evidence3d/evidence0102/model/evi_0102.mrl,6
+evidence3d/evidence0102/model/evi_0102.mod,6
+evidence3d/evidence0102/model/evi_0102_atari.mrl,6
+evidence3d/evidence0102/model/evi_0102_atari.mod,6
+evidence3d/evidence0102/model/evi_0102_atari.sbc,6
+evidence3d/evidence0102/motion/evidence0102.lmt,6
+sound/se/3d_binder/data/3d_binder_futa_1632.mad,0
+sound/se/3d_binder/data/3d_binder_open_1632.mad,0
+sound/se/3d_binder/data/3d_neji_1632.mad,6
+sound/se/3d_binder/se_3d_binder.sbk,6
+sound/se/3d_binder/se_3d_binder.srq,6

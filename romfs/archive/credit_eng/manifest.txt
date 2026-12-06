@@ -1,0 +1,3 @@
+UI/4_menu/45_credit/credit_text.gui,6
+msg/CreditName_eng.gmd,6
+msg/CreditJob_eng.gmd,6

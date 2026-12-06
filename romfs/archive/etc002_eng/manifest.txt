@@ -1,0 +1,6 @@
+obj/etc/etc002/model/etc00200_BM_NOMIP.tex,6
+obj/etc/etc002/model/etc00201_BM_NOMIP.tex,6
+obj/etc/etc002/model/etc002_eng.mrl,6
+obj/etc/etc002/model/etc002_eng.mod,6
+obj/etc/etc002/motion/etc002_eng.lmt,6
+obj/etc/etc002/motion/etc002_eng_0000.sdl,6
